@@ -1,5 +1,10 @@
-# Autonomous-agent-with-intelligence
+# C++ Maze Solver
 
-Code written for the class "programming in C/C++" in Tilburg university.
+Coursework for Programming in C/C++ at Tilburg University.
 
-When run, the agent is capable of navigating through the maze. I achieved this goal to a large extent, successfully implementing a maze solver with DepthFirst Search (DFS) algorithm.The program not only finds a path through the maze but also interacts dynamically with different elements within the maze, such as boosters and hurdles, adjusting its properties accordingly.
+The solver uses depth-first search (DFS) to find a path through a maze and handle boosters and hurdles along the way.
+
+- `Maze_solver.cpp`: solver implementation.
+- `Mazerunner C++ - Tae.pdf`: project report.
+
+This is a coursework project, not a general-purpose autonomous-agent framework.
